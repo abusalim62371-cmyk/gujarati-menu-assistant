@@ -1,0 +1,86 @@
+{
+  "1": {
+    "day": "Monday",
+    "nashto": "Poha, Tea",
+    "lunch": "Flower Aloo, Roti, Dal-Rice",
+    "dinner": "Sev Tamatar, Roti"
+  },
+  "2": {
+    "day": "Tuesday",
+    "nashto": "Masala Puri, Tea",
+    "lunch": "Moong, Roti, Rice",
+    "dinner": "Pav Bhaji, Buttermilk"
+  },
+  "3": {
+    "day": "Wednesday",
+    "nashto": "Upma, Tea",
+    "lunch": "Cabbage, Roti, Dal-Rice",
+    "dinner": "Mix Veg, Roti"
+  },
+  "4": {
+    "day": "Thursday",
+    "nashto": "Sev Mumra, Tea",
+    "lunch": "White Choli, Roti, Rice",
+    "dinner": "Idli Sambhar"
+  },
+  "5": {
+    "day": "Friday",
+    "nashto": "Vaghareli Roti, Tea",
+    "lunch": "Bhindi, Roti, Dal-Rice",
+    "dinner": "Aloo Mutter, Roti"
+  },
+  "6": {
+    "day": "Saturday",
+    "nashto": "Biscuit / Khari, Tea",
+    "lunch": "White Mutter, Roti, Rice",
+    "dinner": "Kadhi Khichdi"
+  },
+  "7": {
+    "day": "Sunday",
+    "nashto": "Khaman, Tea",
+    "lunch": "Any Special",
+    "dinner": "-"
+  },
+  "8": {
+    "day": "Monday",
+    "nashto": "Poha, Tea",
+    "lunch": "Dudhi Chana, Roti, Dal-Rice",
+    "dinner": "Sev Tamatar, Roti"
+  },
+  "9": {
+    "day": "Tuesday",
+    "nashto": "Muthiya, Tea",
+    "lunch": "Cabbage, Roti, Dal-Rice",
+    "dinner": "Dal Dhokli, Rice"
+  },
+  "10": {
+    "day": "Wednesday",
+    "nashto": "Pasta, Tea",
+    "lunch": "Chana, Roti, Rice",
+    "dinner": "Besan Katta, Roti"
+  },
+  "11": {
+    "day": "Thursday",
+    "nashto": "Upma, Tea",
+    "lunch": "Tinda Aloo, Roti, Dal-Rice",
+    "dinner": "Dal Batti, Buttermilk"
+  },
+  "12": {
+    "day": "Friday",
+    "nashto": "Maggi, Tea",
+    "lunch": "Moong, Roti, Rice",
+    "dinner": "Aloo Pyaj, Roti"
+  },
+  "13": {
+    "day": "Saturday",
+    "nashto": "Thepla, Tea",
+    "lunch": "Aloo Palak, Roti, Dal-Rice",
+    "dinner": "Kadhi Pulav"
+  },
+  "14": {
+    "day": "Sunday",
+    "nashto": "Khari Toast, Tea",
+    "lunch": "Any Special",
+    "dinner": "-"
+  }
+}
